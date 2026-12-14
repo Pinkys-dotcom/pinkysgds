@@ -57,3 +57,8 @@ body {
     display: none;
   }
 }
+
+/* Leave room under the Housecall Pro booking popup for the call button */
+body > div.hcp-widget.hcp-widget--visible {
+  bottom: 3.5rem;
+}

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Poppins, Kaushan_Script } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
+import BookingPopup from "@/components/BookingPopup";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import StickyCallBar from "@/components/StickyCallBar";
@@ -111,6 +112,7 @@ export default function RootLayout({
         <main className="flex-1">{children}</main>
         <Footer />
         <StickyCallBar />
+        <BookingPopup />
       </body>
     </html>
   );

@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
 import TrackedLink from "@/components/TrackedLink";
+import { BOOKING_URL } from "@/lib/booking";
 import { site } from "@/lib/site";
-
-const BOOKING_URL =
-  "https://book.housecallpro.com/book/Pinkys-Garage-Doors/71bda3522a3440e08d7fc41ae0ad3393?v2=true";
 
 const title = "Book Now | Pinky's Garage Doors";
 const description = "Book your garage door service online in Phoenix, AZ. Fast, easy scheduling.";
@@ -56,7 +54,6 @@ export default function BookPage() {
           >
             Book Online Now →
           </TrackedLink>
-          <p className="mt-4 text-xs text-ink/50">Opens our secure booking page in a new tab.</p>
         </div>
       </section>
     </>
