@@ -26,3 +26,34 @@ body {
 .text-outline-cream {
   -webkit-text-stroke: 1px var(--color-cream);
 }
+
+/* Home page reviews conveyor */
+.reviews-viewport {
+  overflow: hidden;
+}
+.reviews-track {
+  animation: reviews-scroll linear infinite;
+}
+@media (hover: hover) {
+  .reviews-track:hover {
+    animation-play-state: paused;
+  }
+}
+@keyframes reviews-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+/* Visitors who ask for less motion get a strip they can swipe instead. */
+@media (prefers-reduced-motion: reduce) {
+  .reviews-viewport {
+    overflow-x: auto;
+  }
+  .reviews-track {
+    animation: none;
+  }
+  .reviews-copy,
+  .reviews-pause {
+    display: none;
+  }
+}

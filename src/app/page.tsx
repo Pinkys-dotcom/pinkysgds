@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { serviceIconMap, ClockIcon, ShieldIcon, StarIcon, CreditCardIcon } from "@/components/icons";
-import ReviewsWidget from "@/components/ReviewsWidget";
+import ReviewsSection from "@/components/ReviewsSection";
 import ServiceAreaMap from "@/components/ServiceAreaMap";
 import TrackedLink from "@/components/TrackedLink";
 import { getServiceHref } from "@/lib/servicePages";
@@ -70,6 +70,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Testimonials */}
+      <ReviewsSection />
 
       {/* Trust bar */}
       <section className="border-b border-ink/10 bg-cream">
@@ -180,16 +183,6 @@ export default function Home() {
             </div>
           ))}
         </div>
-      </section>
-
-      {/* Testimonials */}
-      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl font-extrabold uppercase sm:text-4xl">
-            What Our <span className="text-rose">Customers Say</span>
-          </h2>
-        </div>
-        <ReviewsWidget />
       </section>
 
       {/* CTA banner */}
