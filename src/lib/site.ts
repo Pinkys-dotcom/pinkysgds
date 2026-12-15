@@ -7,9 +7,7 @@ export const site = {
   serviceArea: "Serving all of Maricopa County",
   licenseNumber: "ROC# 366803",
   hours: [
-    { label: "Mon – Fri", value: "7:00am – 6:00pm" },
-    { label: "Saturday", value: "8:00am – 2:00pm" },
-    { label: "Sunday", value: "Closed" },
+    { label: "Mon – Sun", value: "Open 24 hours" },
   ],
 };
 

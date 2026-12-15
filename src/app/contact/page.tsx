@@ -66,7 +66,7 @@ export default function ContactPage() {
                 </li>
               ))}
             </ul>
-            <p className="mt-2 text-sm font-semibold text-rose">Emergency service available</p>
+            <p className="mt-2 text-sm font-semibold text-rose">Open 24/7 for emergency garage door repair</p>
           </div>
         </div>
       </section>
