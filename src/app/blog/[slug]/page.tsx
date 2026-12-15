@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import TrackedLink from "@/components/TrackedLink";
 import { blogPosts, getBlogPost, type ContentBlock } from "@/lib/blog";
@@ -21,6 +23,9 @@ export async function generateMetadata({
 
   const title = `${post.title} | Pinky's Garage Doors`;
   const url = `/blog/${post.slug}`;
+  const image = post.image
+    ? { url: post.image.src, width: post.image.width, height: post.image.height }
+    : { url: "/images/og-image.jpg", width: 1200, height: 630 };
 
   return {
     title,
@@ -32,13 +37,13 @@ export async function generateMetadata({
       url,
       type: "article",
       publishedTime: post.date,
-      images: [{ url: "/images/og-image.jpg", width: 1200, height: 630 }],
+      images: [image],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description: post.description,
-      images: ["/images/og-image.jpg"],
+      images: [image.url],
     },
   };
 }
@@ -51,6 +56,36 @@ function formatDate(date: string) {
   });
 }
 
+// Renders the **bold** and [label](/link) markup used in post text.
+function Rich({ text }: { text: string }) {
+  return text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/).map((part, i) => {
+    if (part.startsWith("**")) {
+      return (
+        <strong key={i} className="font-bold text-ink">
+          {part.slice(2, -2)}
+        </strong>
+      );
+    }
+    const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (link) {
+      return (
+        <Link key={i} href={link[2]} className="font-semibold text-rose underline hover:text-rose-dark">
+          {link[1]}
+        </Link>
+      );
+    }
+    return part;
+  });
+}
+
+function Items({ items }: { items: string[] }) {
+  return items.map((item) => (
+    <li key={item}>
+      <Rich text={item} />
+    </li>
+  ));
+}
+
 function Block({ block }: { block: ContentBlock }) {
   switch (block.type) {
     case "h2":
@@ -60,14 +95,58 @@ function Block({ block }: { block: ContentBlock }) {
     case "ul":
       return (
         <ul className="mt-4 list-disc space-y-2 pl-6 text-ink/70">
-          {block.items.map((item) => (
-            <li key={item}>{item}</li>
-          ))}
+          <Items items={block.items} />
         </ul>
+      );
+    case "ol":
+      return (
+        <ol className="mt-4 list-decimal space-y-3 pl-6 text-ink/70">
+          <Items items={block.items} />
+        </ol>
+      );
+    case "summary":
+      return (
+        <div className="mt-6 rounded-lg border border-ink/10 bg-white p-6 shadow-sm">
+          <p className="text-sm font-bold uppercase tracking-wide text-rose">{block.title}</p>
+          <ul className="mt-3 list-disc space-y-2 pl-5 text-ink/70">
+            <Items items={block.items} />
+          </ul>
+        </div>
+      );
+    case "table":
+      return (
+        <div className="mt-6 overflow-x-auto rounded-lg border border-ink/10 bg-white">
+          <table className="w-full text-left text-sm">
+            <thead className="bg-ink text-cream">
+              <tr>
+                {block.head.map((cell) => (
+                  <th key={cell} scope="col" className="p-3 font-bold">
+                    {cell}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {block.rows.map((row) => (
+                <tr key={row[0]} className="border-t border-ink/10 align-top">
+                  {row.map((cell) => (
+                    <td key={cell} className="p-3 text-ink/70">
+                      <Rich text={cell} />
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       );
     case "p":
     default:
-      return <p className="mt-4 text-ink/70">{block.text}</p>;
+      return (
+        <p className="mt-4 text-ink/70">
+          <Rich text={block.text} />
+        </p>
+      );
   }
 }
 
@@ -86,6 +165,7 @@ export default async function BlogPostPage({
     headline: post.title,
     description: post.description,
     datePublished: post.date,
+    ...(post.image && { image: `${siteUrl}${post.image.src}` }),
     author: { "@type": "Organization", name: site.name },
     publisher: { "@type": "Organization", name: site.name },
     mainEntityOfPage: `${siteUrl}/blog/${post.slug}`,
@@ -107,6 +187,17 @@ export default async function BlogPostPage({
 
       <section className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
         <article>
+          {post.image && (
+            <Image
+              src={post.image.src}
+              alt={post.image.alt}
+              width={post.image.width}
+              height={post.image.height}
+              priority
+              sizes="(min-width: 768px) 440px, 90vw"
+              className="mx-auto mb-8 h-auto max-h-[520px] w-auto rounded-lg shadow-sm"
+            />
+          )}
           {post.content.map((block, i) => (
             <Block key={i} block={block} />
           ))}

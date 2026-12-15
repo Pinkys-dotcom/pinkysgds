@@ -2,13 +2,18 @@ export type ContentBlock =
   | { type: "p"; text: string }
   | { type: "h2"; text: string }
   | { type: "h3"; text: string }
-  | { type: "ul"; items: string[] };
+  | { type: "ul"; items: string[] }
+  | { type: "ol"; items: string[] }
+  | { type: "summary"; title: string; items: string[] }
+  | { type: "table"; head: string[]; rows: string[][] };
 
 export type BlogPost = {
   slug: string;
   title: string;
   description: string;
   date: string;
+  image?: { src: string; alt: string; width: number; height: number };
+  // Text in content blocks may use **bold** and [label](/link).
   content: ContentBlock[];
 };
 
@@ -240,6 +245,191 @@ export const blogPosts: BlogPost[] = [
         text: "This is exactly the kind of decision that should come with a straight answer, not an upsell. At Pinky's Garage Doors, we'll tell you plainly whether a repair will genuinely hold up or whether you'd be pouring money into a door that's on its way out. Call 480-901-0355 or request a free estimate and we'll help you figure out the right call for your home and budget.",
       },
     ],
+  },
+  {
+    slug: "garage-door-stuck-open-phoenix",
+    title: "Garage Door Stuck Open in Phoenix? What Should You Do?",
+    description: "Garage door stuck open in Phoenix? Learn what to leave alone, how to keep your household safe, and what to tell a repair technician when you call.",
+    date: "2026-12-14",
+    image: {
+      src: "/images/blog/garage-door-stuck-open-phoenix.jpg",
+      alt: "Pinky’s Garage Doors technician beside a company service truck",
+      width: 1206,
+      height: 1432
+    },
+    content: [
+      {
+        type: "p",
+        text: "If your garage door is stuck open, stop using the opener, keep everyone clear of the opening, and don’t pull the red emergency release. Call a garage door technician from a safe spot, especially if the door is crooked, you heard a loud bang, or the garage can’t be secured."
+      },
+      {
+        type: "summary",
+        title: "TL;DR",
+        items: [
+          "Garage door stuck open in Phoenix? Stop using the opener and keep people, pets, and vehicles away from the opening.",
+          "If you suspect a broken spring or cable, leave the emergency release and the door hardware alone.",
+          "Pinky’s Garage Doors takes emergency repair calls 24/7 in Phoenix at 480-901-0355."
+        ]
+      },
+      {
+        type: "h2",
+        text: "What should you do if your garage door is stuck open in Phoenix?"
+      },
+      {
+        type: "ol",
+        items: [
+          "**Stop using the controls.** Put down the remote and let everyone at home know not to use the wall button, keypad, or phone app. Don’t try another cycle to see if the door clears itself.",
+          "**Keep the opening clear.** Don’t walk or drive under the door, even if it looks fully open and hasn’t moved for a while. Use another entrance if you can reach it without passing under the door.",
+          "**Leave the release cord and hardware alone.** Don’t pull the red cord, push the door, or try to prop it up. If a spring is weak or broken, releasing the opener can let the door fall.",
+          "**Call and describe what happened.** If you need [emergency garage door repair](/services/emergency-garage-door-repair), say whether the door is fully open or hanging partway down, whether it looks level, and whether you heard a bang. You don’t need to test it again to give useful information."
+        ]
+      },
+      {
+        type: "h2",
+        text: "How do you keep your home secure while you wait?"
+      },
+      {
+        type: "p",
+        text: "An open garage leaves the interior exposed, but getting it shut is not worth standing under a door that might move. If you can reach the door between the garage and your home without going near the overhead door, close and lock it. Keep children and pets away from the garage and use a different entrance."
+      },
+      {
+        type: "p",
+        text: "If securing the garage would require passing under the door or handling it, leave it as it is and explain the situation when you call. If your car is blocked in, mention that rather than trying to squeeze it through."
+      },
+      {
+        type: "h2",
+        text: "What the door did before it stopped can help"
+      },
+      {
+        type: "p",
+        text: "You don’t need to diagnose the door yourself. If you already noticed one of these signs, mention it. If you didn’t, there’s no need to go back for a closer look."
+      },
+      {
+        type: "table",
+        head: [
+          "What you noticed from a safe spot",
+          "What to tell the technician"
+        ],
+        rows: [
+          [
+            "The door went down briefly and then reversed",
+            "Say how far it moved before reversing and whether you noticed anything in the opening. Don’t bypass the safety sensors."
+          ],
+          [
+            "One side hung lower than the other",
+            "Say which side looked lower, if you remember. Leave the door, tracks, and cables untouched."
+          ],
+          [
+            "You heard a loud bang or saw a loose cable",
+            "Mention it right away. Don’t touch the cable or pull the release cord to test the door."
+          ],
+          [
+            "The opener made noise but the door didn’t move",
+            "Describe the sound and what the door did. Don’t run it again just to reproduce the sound."
+          ]
+        ]
+      },
+      {
+        type: "p",
+        text: "A door that reverses without visible damage can have a different problem from one that hangs crooked after a bang. Neither symptom is a diagnosis. The Door and Access Systems Manufacturers Association advises leaving spring-system repairs to a trained professional."
+      },
+      {
+        type: "h2",
+        text: "What should you say when you call for help?"
+      },
+      {
+        type: "p",
+        text: "Start with the problem: “My garage door is stuck open and won’t close.” Then give your Phoenix address or ZIP code and say if the garage can’t be secured or if a vehicle is blocked. If the door stopped after an impact or made a loud noise, mention that before describing the opener."
+      },
+      {
+        type: "p",
+        text: "**Call Pinky’s Garage Doors at (480) 901-0355.** Pinky’s Garage Doors is open 24/7 for emergency garage door repair in Phoenix. Ask for a current arrival estimate when you call."
+      },
+      {
+        type: "h2",
+        text: "Does a stuck-open garage door mean you need a new one?"
+      },
+      {
+        type: "p",
+        text: "**No. A door being stuck open tells you what happened, not what needs replacing.** A damaged part can stop an otherwise repairable door from moving. Damage to the door itself calls for a different conversation than a problem with a spring, cable, sensor, or opener."
+      },
+      {
+        type: "p",
+        text: "Ask the technician to show you what failed, explain whether a repair can restore safe operation, and tell you if any other damage affects that decision. Pinky’s Garage Doors explains what needs fixing without pushing a new door when a repair will do. If replacement is recommended, ask what makes a repair unsuitable before you decide."
+      },
+      {
+        type: "h2",
+        text: "FAQ"
+      },
+      {
+        type: "h3",
+        text: "Can I pull the red cord if my garage door is stuck open?"
+      },
+      {
+        type: "p",
+        text: "No. Leave the emergency release alone when the door is stuck open. If a spring can’t support the door, disconnecting the opener can let it fall."
+      },
+      {
+        type: "h3",
+        text: "Can I drive out if the garage door is stuck all the way up?"
+      },
+      {
+        type: "p",
+        text: "Don’t drive under a door that is stuck open, even if there appears to be enough room. Tell the repair service if your car is blocked in."
+      },
+      {
+        type: "h3",
+        text: "What if my garage door starts closing and then goes back up?"
+      },
+      {
+        type: "p",
+        text: "Stop running it and tell the technician it reverses. Don’t cover or disconnect the safety sensors to get it shut."
+      },
+      {
+        type: "h3",
+        text: "What if I heard a bang before the door stopped?"
+      },
+      {
+        type: "p",
+        text: "Stop using the door and call a technician. Mention the bang and whether the door looks uneven, but don’t approach it to look for damage."
+      },
+      {
+        type: "h3",
+        text: "Should I try to hold the garage door up with something?"
+      },
+      {
+        type: "p",
+        text: "No. Keep clear instead of trying to brace or support the door. Tell the technician if it is hanging partway down."
+      },
+      {
+        type: "h3",
+        text: "Can I call Pinky’s Garage Doors at night in Phoenix?"
+      },
+      {
+        type: "p",
+        text: "Yes. Pinky’s Garage Doors is open 24/7 for emergency garage door repair. Call 480-901-0355 and ask about current response time."
+      },
+      {
+        type: "h2",
+        text: "One last thing"
+      },
+      {
+        type: "p",
+        text: "Before you wait for help, tell anyone who might come home not to use the garage remote or park under the opening. That includes anyone who normally opens the door from their car without seeing it first."
+      },
+      {
+        type: "h2",
+        text: "Related guides"
+      },
+      {
+        type: "ul",
+        items: [
+          "[What to know about garage door spring replacement](/services/garage-door-spring-replacement)",
+          "[Broken garage door spring warning signs](/blog/garage-door-spring-warning-signs)",
+          "[Garage door won’t open? Common causes](/blog/garage-door-wont-open-causes)"
+        ]
+      }
+    ]
   },
 ];
 
