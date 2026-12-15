@@ -140,6 +140,29 @@ export default async function ServiceDetailPage({
 
           <p className="mt-10 text-ink/70">{service.whyParagraph}</p>
 
+          {service.slug === "emergency-garage-door-repair" && (
+            <>
+              <section className="mt-10">
+                <h2 className="text-2xl font-extrabold">What emergency garage door repair costs in Phoenix</h2>
+                <p className="mt-4 text-ink/70">
+                  The cost depends on what needs repair. We offer a free estimate, and a technician checks the door and affected parts to diagnose the problem. You get an upfront price before any work begins. Call 480-901-0355 for a real-time quote.
+                </p>
+              </section>
+              <section className="mt-10">
+                <h2 className="text-2xl font-extrabold">Do you come out on weekends?</h2>
+                <p className="mt-4 text-ink/70">
+                  Yes. Saturday hours are 8:00am to 2:00pm. Same-day service is available in most cases; call to check availability. Sunday is closed.
+                </p>
+              </section>
+              <section className="mt-10">
+                <h2 className="text-2xl font-extrabold">Do you cover my city?</h2>
+                <p className="mt-4 text-ink/70">
+                  We serve Avondale, Buckeye, Cave Creek, Chandler, Fountain Hills, Gilbert, Glendale, Goodyear, Mesa, Paradise Valley, Peoria, Phoenix, Queen Creek, Scottsdale, Sun City, Surprise, Tempe and other communities across Maricopa County. Call to check availability at your address.
+                </p>
+              </section>
+            </>
+          )}
+
           <div className="mt-14">
             <h2 className="text-2xl font-extrabold">Frequently Asked Questions</h2>
             <div className="mt-6 space-y-6">
@@ -149,6 +172,18 @@ export default async function ServiceDetailPage({
                   <p className="mt-2 text-ink/70">{faq.answer}</p>
                 </div>
               ))}
+              {service.slug === "emergency-garage-door-repair" && (
+                <>
+                  <div className="border-b border-ink/10 pb-6">
+                    <h3 className="font-bold text-ink">Is a broken garage door considered an emergency?</h3>
+                    <p className="mt-2 text-ink/70">It can be, especially if it leaves your home unsecured, traps your vehicle, or looks unsafe to operate. Keep people clear and call us; we diagnose the problem and give you an upfront price before work begins.</p>
+                  </div>
+                  <div className="border-b border-ink/10 pb-6 last:border-0">
+                    <h3 className="font-bold text-ink">What is the average cost to repair a garage door?</h3>
+                    <p className="mt-2 text-ink/70">Repair costs vary with the problem and parts needed, so an average may not reflect your repair. We offer a free estimate and an upfront price after diagnosis, before any work begins.</p>
+                  </div>
+                </>
+              )}
             </div>
           </div>
         </div>
