@@ -13,6 +13,31 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+/* BEGIN RYZE GENERATED POSTS */
+{
+  "slug": "ryze-setup-test",
+  "title": "Publishing preview check",
+  "description": "Test content for the Pinky’s publishing preview.",
+  "date": "2026-12-15",
+  "content": [
+    {
+      "type": "p",
+      "text": "Preview content for validating the article layout."
+    },
+    {
+      "type": "h2",
+      "text": "Example section"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "First item",
+        "[Emergency garage door repair](/services/emergency-garage-door-repair)"
+      ]
+    }
+  ]
+},
+/* END RYZE GENERATED POSTS */
   {
     slug: "garage-door-spring-warning-signs",
     title: "5 Warning Signs Your Garage Door Spring Is About to Break",
