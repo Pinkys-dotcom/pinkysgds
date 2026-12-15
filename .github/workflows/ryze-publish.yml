@@ -1,12 +1,15 @@
 name: Ryze publishing
 on:
   push:
+    branches:
+      - main
+      - ryze/publishing-setup
     paths:
       - 'blog/data/**'
       - 'scripts/ryze-convert.mjs'
       - '.github/workflows/ryze-publish.yml'
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: ryze-publish-${{ github.ref }}
   cancel-in-progress: false
@@ -23,3 +26,13 @@ jobs:
       - run: node scripts/ryze-convert.mjs
       - run: npm ci
       - run: npm run build
+      - name: Save verified blog catalog
+        env:
+          PUSH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- src/lib/blog.ts
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update generated blog posts'
+          AUTH=$(printf 'x-access-token:%s' "$PUSH_TOKEN" | base64 -w0)
+          echo "::add-mask::$AUTH"
+          git -c http.extraheader="AUTHORIZATION: basic $AUTH" push origin "HEAD:$GITHUB_REF"
