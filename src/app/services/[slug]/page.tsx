@@ -151,7 +151,7 @@ export default async function ServiceDetailPage({
               <section className="mt-10">
                 <h2 className="text-2xl font-extrabold">Do you come out on weekends?</h2>
                 <p className="mt-4 text-ink/70">
-                  Yes. Saturday hours are 8:00am to 2:00pm. Same-day service is available in most cases; call to check availability. Sunday is closed.
+                  Yes. We&apos;re open 24/7, including Saturdays and Sundays. Same-day service is available in most cases; call to check availability.
                 </p>
               </section>
               <section className="mt-10">
