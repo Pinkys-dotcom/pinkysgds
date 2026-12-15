@@ -713,6 +713,248 @@ export const blogPosts: BlogPost[] = [
       }
     ]
   },
+  {
+    slug: "repair-or-replace-garage-door-opener",
+    title: "Should You Repair or Replace Your Garage Door Opener?",
+    seoTitle: "Repair or Replace Your Garage Door Opener? | Phoenix",
+    description: "Should you repair or replace your garage door opener? See when a fix makes sense, when to stop using the door, and what to ask a Phoenix technician.",
+    date: "2026-12-14",
+    image: {
+      src: "/images/blog/repair-or-replace-garage-door-opener.jpg",
+      alt: "Dark garage doors on a stucco home with a concrete driveway",
+      width: 1200,
+      height: 900
+    },
+    content: [
+      {
+        type: "p",
+        text: "Repair a garage door opener when the problem is limited to a specific part and the technician can restore safe operation. Compare replacement when failures keep coming back, a compatible part can’t be sourced, or the opener can’t be made to reverse safely. If the door hangs crooked or a cable looks loose, stop using it: the door itself needs attention before you decide what to do with the opener."
+      },
+      {
+        type: "summary",
+        title: "TL;DR",
+        items: [
+          "Repair a garage door opener when one fix can restore safe, reliable operation.",
+          "Compare replacement for repeated failures, unavailable parts, or an opener that can’t be made safe.",
+          "A crooked door or loose cable points to a door problem. Stop using the opener.",
+          "Pinky’s Garage Doors can check whether the door or the opener is causing the trouble."
+        ]
+      },
+      {
+        type: "h2",
+        text: "Should you repair or replace your garage door opener?"
+      },
+      {
+        type: "p",
+        text: "The right call depends on **what failed, what can be repaired, and how the door works after the fix**. The opener is the motorized unit that moves the door. The springs, cables, rollers, and tracks are separate parts of the door system. A replacement opener won’t fix a door that’s binding or sitting crooked."
+      },
+      {
+        type: "p",
+        text: "If the cause isn’t clear, have the door and the [garage door opener](/services/garage-door-openers) checked together. Ask the technician to tell you what failed before recommending any parts. That’s especially useful when the opener still runs but the door stops partway: what you hear doesn’t tell you what needs replacing."
+      },
+      {
+        type: "table",
+        head: [
+          "What you’re seeing",
+          "Best next step",
+          "What it doesn’t tell you"
+        ],
+        rows: [
+          [
+            "One remote fails, but the wall button works normally",
+            "Check the remote battery and follow the manufacturer’s instructions for that remote",
+            "A bad remote doesn’t mean you need a new opener."
+          ],
+          [
+            "The door reverses while closing",
+            "Check for an obvious obstruction from a safe spot. Call if it keeps happening.",
+            "A reversal alone doesn’t identify a bad sensor, opener, or door part."
+          ],
+          [
+            "The opener hums but the door won’t move",
+            "Stop trying to run it and have the system checked",
+            "The sound alone doesn’t confirm a bad motor."
+          ],
+          [
+            "The door hangs unevenly or a cable looks loose",
+            "Keep people and pets clear and call for repair",
+            "A new opener won’t correct a spring, cable, or track problem."
+          ],
+          [
+            "The same fault comes back after repair",
+            "Ask what failed this time and compare written repair and replacement scopes",
+            "A second symptom isn’t necessarily a second failure of the same part."
+          ]
+        ]
+      },
+      {
+        type: "p",
+        text: "**Why this matters:** If you buy an opener before checking the door, you can spend money without solving the problem. If you fix one part without checking the safety systems, you still don’t know whether the door works safely. Get the diagnosis first and the safety check at the end."
+      },
+      {
+        type: "h2",
+        text: "When is opener repair the better call?"
+      },
+      {
+        type: "p",
+        text: "Repair makes sense when the fault is isolated, the rest of the system is in good condition, and the necessary part can be matched to your opener. It’s also the simpler choice when the thing that failed isn’t the opener at all. LiftMaster’s residential troubleshooting guide lists remote batteries, obstructed or misaligned sensors, track problems, and broken springs among the reasons an opener might appear not to work."
+      },
+      {
+        type: "p",
+        text: "A remote is a useful example. If the wall control and another remote work normally, start with the remote that failed rather than ordering a motor. If the door itself no longer moves normally, stop treating it as a remote problem. Tell the technician which controls worked and what the door did."
+      },
+      {
+        type: "p",
+        text: "A faulty sensor or control can still need a professional fix. Ask the technician to identify the part, explain why it failed, and confirm that the opener operates correctly after the repair. If a part is specific to your model, get the model checked rather than assuming a similar-looking part will fit."
+      },
+      {
+        type: "h2",
+        text: "When is a new opener worth considering?"
+      },
+      {
+        type: "p",
+        text: "Replacement becomes a practical option when repairs keep coming back, more than one component needs work, or a required part is no longer available for your unit. Age is a clue, not a diagnosis. Ask what a repair would leave in place and what replacing the unit would actually change."
+      },
+      {
+        type: "p",
+        text: "Safety is a separate decision from convenience. The U.S. Consumer Product Safety Commission adopted reversing requirements for automatic residential openers covered by its 1991 standard and added external entrapment protection requirements in 1993. Its consumer guidance says that, on systems that use electric eyes, the eyes should be **4 to 6 inches above the floor**. Those details explain why an older setup is worth checking, not how to adjust it yourself. **If the opener won’t reverse safely, stop using the automatic system until a technician has assessed it.**"
+      },
+      {
+        type: "p",
+        text: "If you’re shopping for a replacement in 2027, put everyday needs ahead of optional features. For a garage next to a bedroom, ask about operating noise and whether the door itself is making some of it. If access during an outage is the priority, ask whether backup power is included on the exact model you’re considering. Don’t assume a smart opener has a backup battery just because it comes with phone control."
+      },
+      {
+        type: "h2",
+        text: "What actually changes the repair-or-replace decision?"
+      },
+      {
+        type: "ul",
+        items: [
+          "**Which part failed.** A bad remote and a failed opener component aren’t the same job. Ask for the specific fault, not just a description of the symptom.",
+          "**Whether the door moves correctly.** A door that binds or hangs unevenly needs its own diagnosis. A replacement opener isn’t a substitute for fixing that problem.",
+          "**Whether the right part is available.** Ask the technician to check the exact brand and model. If the part can’t be sourced, ask what that means for restoring safe operation.",
+          "**Whether the problem is recurring.** Save earlier invoices if you have them. They can show whether you’re paying to fix the same fault or dealing with a separate problem.",
+          "**Whether the safety systems work.** Ask for a check of the sensors and reversing function before putting an automatic door back into regular use.",
+          "**What changes if you replace it.** Compare the controls, accessories, and any backup features you’ll actually use. A feature you don’t need isn’t a reason to replace an otherwise repairable opener."
+        ]
+      },
+      {
+        type: "h2",
+        text: "What can you check without touching the door hardware?"
+      },
+      {
+        type: "p",
+        text: "If the door looks level and nothing suggests a broken part, note which controls worked when the problem first happened. If one remote failed but the wall button worked normally, you can check the remote’s battery as directed by its manual. From a safe spot, look for something obvious in the door’s path, such as a bin. Don’t put yourself under a door that’s open or partly open to investigate."
+      },
+      {
+        type: "p",
+        text: "Write down what happened without trying to reproduce it. Did it start after a power outage? Did the light blink or the opener hum? Did the door stop moving, reverse, or hang at an angle? If you can see the model label safely, take a photo or find the model on the manual instead."
+      },
+      {
+        type: "p",
+        text: "**Don’t adjust springs or cables, bypass safety sensors, or pull the release cord on an open or damaged door.** If the door is stuck open, follow the precautions in the [stuck-open garage door guide](/blog/garage-door-stuck-open-phoenix). Tell the technician if a vehicle is trapped so they understand what access you need."
+      },
+      {
+        type: "h2",
+        text: "Can you replace the opener without replacing the door?"
+      },
+      {
+        type: "p",
+        text: "Yes, if the door is in sound condition and the new opener is compatible with it. Ask the installer to check the door and the space available for the new unit. Then ask which pieces can stay and which come with the opener, including the rail, wall control, remotes, and sensors. Don’t assume the accessories you already use carry over to a different model."
+      },
+      {
+        type: "p",
+        text: "The reverse is also possible: you can sometimes replace the door without buying a new opener. If both jobs appear on the quote, ask why each is recommended and whether the work can be separated. The [Phoenix garage door installation cost guide](/blog/garage-door-installation-cost-phoenix) explains how to read a written quote when a door and an opener are being discussed together."
+      },
+      {
+        type: "h2",
+        text: "How should you compare the two quotes?"
+      },
+      {
+        type: "p",
+        text: "For a repair, ask the technician to name the faulty part, the part they’ll install, and what they’ll test afterward. For replacement, ask for the exact model, which accessories are included, whether the old unit is removed, and which controls will be set up before the technician leaves. Compare written scopes rather than two totals that might cover different work."
+      },
+      {
+        type: "p",
+        text: "If you’re weighing a 2027 repair quote against an upgrade, ask what you’d lose by keeping the old unit. Some households only need the door to operate safely from a wall button and a remote. Others have a specific reason to add backup power or choose a quieter setup. If both options restore safe operation, that difference helps you decide whether the upgrade is worth it to you."
+      },
+      {
+        type: "p",
+        text: "**Pinky’s Garage Doors checks the door and opener before recommending garage door opener repair or replacement in Phoenix.** Call Pinky’s Garage Doors at **(480) 901-0355** and describe what you saw or heard. If the door is crooked, partly open, or not reversing, say that first and leave the controls alone."
+      },
+      {
+        type: "h2",
+        text: "FAQ"
+      },
+      {
+        type: "h3",
+        text: "Should I replace my garage door opener if only one remote stopped working?"
+      },
+      {
+        type: "p",
+        text: "Not usually. If the wall button works and the door operates normally, check the remote battery and follow the instructions for that remote before considering a new opener."
+      },
+      {
+        type: "h3",
+        text: "Does a humming garage door opener mean the motor is bad?"
+      },
+      {
+        type: "p",
+        text: "No. A hum doesn’t establish what failed. Stop trying to move the door and have the door and opener checked."
+      },
+      {
+        type: "h3",
+        text: "Can I keep the same garage door if I get a new opener?"
+      },
+      {
+        type: "p",
+        text: "Yes, if the door is in sound condition and works with the new model. Ask the installer to check both before you approve replacement."
+      },
+      {
+        type: "h3",
+        text: "What if my opener won’t reverse?"
+      },
+      {
+        type: "p",
+        text: "Stop using the automatic opener and have it checked. Don’t bypass sensors or keep cycling the door to troubleshoot it."
+      },
+      {
+        type: "h3",
+        text: "Is a new opener the answer to a noisy garage door?"
+      },
+      {
+        type: "p",
+        text: "Not always. Have the door and opener checked separately so you know where the noise comes from before making a purchase."
+      },
+      {
+        type: "h3",
+        text: "What should I ask for before approving a garage door opener repair?"
+      },
+      {
+        type: "p",
+        text: "Ask which part failed, whether the right replacement part is available, and what safety checks the technician will perform when the job is done."
+      },
+      {
+        type: "h2",
+        text: "One last thing"
+      },
+      {
+        type: "p",
+        text: "Before you agree to either job, ask one question: **What will you show me working when you’re finished?** A clear answer should cover the controls you actually use and the safety checks, not just whether the motor turns. That gives you a better way to judge the result than the age of the opener or the number of features on the box."
+      },
+      {
+        type: "h2",
+        text: "Related guides"
+      },
+      {
+        type: "ul",
+        items: [
+          "[Why your garage door won’t open](/blog/garage-door-wont-open-causes)",
+          "[How to decide whether to repair or replace the door itself](/blog/repair-or-replace-garage-door)"
+        ]
+      }
+    ]
+  },
 ];
 
 export function getBlogPost(slug: string) {
