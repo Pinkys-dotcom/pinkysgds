@@ -10,6 +10,8 @@ export type ContentBlock =
 export type BlogPost = {
   slug: string;
   title: string;
+  // Search result title, when it should differ from the headline.
+  seoTitle?: string;
   description: string;
   date: string;
   image?: { src: string; alt: string; width: number; height: number };
@@ -427,6 +429,286 @@ export const blogPosts: BlogPost[] = [
           "[What to know about garage door spring replacement](/services/garage-door-spring-replacement)",
           "[Broken garage door spring warning signs](/blog/garage-door-spring-warning-signs)",
           "[Garage door won’t open? Common causes](/blog/garage-door-wont-open-causes)"
+        ]
+      }
+    ]
+  },
+  {
+    slug: "garage-door-installation-cost-phoenix",
+    title: "What Does Garage Door Installation Cost in Phoenix?",
+    seoTitle: "Garage Door Installation Cost in Phoenix: 2027 Guide",
+    description: "See what affects garage door installation cost in Phoenix, from door size and insulation to labor and haul-away, and learn how to compare written quotes.",
+    date: "2026-12-14",
+    image: {
+      src: "/images/blog/garage-door-installation-cost-phoenix.jpg",
+      alt: "White garage door with a row of windows on a stucco home",
+      width: 1200,
+      height: 900
+    },
+    content: [
+      {
+        type: "p",
+        text: "Garage door installation cost in Phoenix depends on the size of the opening, the door you choose, and what the installer includes. For a 2027 budget, ask for an itemized quote for the **complete installed job**, not just the door. Check whether the opener, removal of the old door, and any work on the opening are included before comparing totals."
+      },
+      {
+        type: "summary",
+        title: "TL;DR",
+        items: [
+          "Garage door installation cost in Phoenix depends on door size, materials, insulation, and what the installer includes.",
+          "Compare garage door replacement quotes with the same door, labor, hardware, and haul-away.",
+          "Ask Pinky’s Garage Doors for a repair opinion if only one part failed.",
+          "Keep a working garage door opener only if the installer confirms it fits the new setup."
+        ]
+      },
+      {
+        type: "h2",
+        text: "What does garage door installation cost in Phoenix?"
+      },
+      {
+        type: "p",
+        text: "Start by separating the door from the work it takes to install it. An advertised door and a quote for a ready-to-use garage door describe different purchases. The first is a product. The second should spell out what needs to happen before you can park inside again."
+      },
+      {
+        type: "p",
+        text: "When you ask Pinky’s Garage Doors about [new garage doors](/services/new-garage-doors), describe the opening and why you’re replacing the door. Mention if you want to keep your opener. That gives you a starting point for a quote based on your home, not a generic estimate for a different opening."
+      },
+      {
+        type: "table",
+        head: [
+          "Quote line",
+          "What to check before you compare"
+        ],
+        rows: [
+          [
+            "Door",
+            "Opening size, panel material, finish, insulation, and windows"
+          ],
+          [
+            "Installation",
+            "Labor, delivery, and compatible tracks, springs, and other hardware"
+          ],
+          [
+            "Old door",
+            "Whether disassembly, removal, and haul-away are included"
+          ],
+          [
+            "Opener",
+            "Whether it stays, gets replaced, or appears as an optional item"
+          ],
+          [
+            "Opening and seals",
+            "Whether trim, weather seals, or changes to framing are part of the job"
+          ]
+        ]
+      },
+      {
+        type: "p",
+        text: "**Why this matters:** Two 2027 quotes can look like they’re for the same job when only one includes the work you need. Compare the written scope first. If a line is missing, ask whether it’s included, optional, or not needed. Don’t assume a blank means included."
+      },
+      {
+        type: "h2",
+        text: "Single, double, or custom: start with the opening"
+      },
+      {
+        type: "p",
+        text: "Clopay’s residential sizing guide lists common single doors at **8 or 9 feet wide by 7 feet high** and a common double door at **16 feet wide by 7 feet high**. Use those dimensions for context, not as an order size. The installer should measure your opening and check the clearance above and beside it before you commit."
+      },
+      {
+        type: "table",
+        head: [
+          "Door setup",
+          "Best for",
+          "What to confirm"
+        ],
+        rows: [
+          [
+            "Standard single door",
+            "Replacing a door over a one-car opening",
+            "Confirm the opening’s actual width and height; don’t order from an old listing or floor plan."
+          ],
+          [
+            "Standard double door",
+            "Keeping one wide opening for two vehicles",
+            "Confirm the model and compatible hardware for the full width."
+          ],
+          [
+            "Custom size or different layout",
+            "An opening that doesn’t match a standard size, or a planned change to the garage front",
+            "Ask what’s part of the door quote and what needs a separate scope."
+          ]
+        ]
+      },
+      {
+        type: "h3",
+        text: "Is one double door the same quote as two single doors?"
+      },
+      {
+        type: "p",
+        text: "No. Two single openings use two door assemblies, and each opening can have its own opener. One double door has a different size and hardware configuration. If you’re thinking of combining two openings, get the opening work priced separately instead of treating it as a simple door swap."
+      },
+      {
+        type: "h3",
+        text: "What if the old door fits, but your vehicle doesn’t?"
+      },
+      {
+        type: "p",
+        text: "Tell the installer what you need to clear before choosing a model. A taller vehicle or a roof rack can make a straight replacement the wrong choice. Ask whether your current opening limits the finished clearance and what a change would involve. Settle that before the door is ordered."
+      },
+      {
+        type: "h2",
+        text: "What changes an installation quote in Phoenix?"
+      },
+      {
+        type: "ul",
+        items: [
+          "**Opening size and clearance.** An unusual opening or limited room above it can change which doors and tracks fit. Let the installer check the space before you settle on a model.",
+          "**Door material and panel design.** Ask for the exact style and finish. A quote for a classic raised panel isn’t a direct comparison with one for a modern flush panel if the rest of the specifications differ too.",
+          "**Insulation.** Compare insulated and uninsulated options if the garage gets uncomfortable or shares a wall with living space. Compare the construction and seals, not just the word “insulated” in the listing.",
+          "**Windows and finish.** Windows bring in daylight, but think about what people can see from the driveway. If you’re comparing glass choices, keep the rest of the door the same so you can see what that one change does to the quote.",
+          "**Removal and finishing work.** Ask who takes away the old door and handles any trim, framing, and seals. A straightforward swap isn’t the same job as replacing a door in a damaged opening.",
+          "**Opener and controls.** Ask whether the existing opener can stay. If you want a new one, have the model and any wall controls, remotes, or backup features written out separately."
+        ]
+      },
+      {
+        type: "p",
+        text: "For a 2027 quote, have optional changes listed beside the base setup rather than rolled into one total. If you take out a window option, you shouldn’t have to give up a clear answer on removal or installation. Change one choice at a time so you can tell what changed on paper."
+      },
+      {
+        type: "h3",
+        text: "Is an insulated garage door worth it in Phoenix?"
+      },
+      {
+        type: "p",
+        text: "It’s worth comparing if the garage shares a wall with living space or you spend time working in it. A plain door can still make sense for a detached garage you use mainly for parking. An insulated door isn’t air conditioning, and the condition of the seals and the rest of the garage matters too. Ask to see both options for the same opening before you decide."
+      },
+      {
+        type: "h3",
+        text: "Do you need a new opener with a new garage door?"
+      },
+      {
+        type: "p",
+        text: "Not automatically. Ask the installer to check the opener’s condition and whether it works with the new door. If it can stay, have that written into the quote. If it can’t, ask why and look at the [garage door opener options](/services/garage-door-openers) separately so you can tell a necessary change from a feature you want."
+      },
+      {
+        type: "h2",
+        text: "How to compare written quotes without missing anything"
+      },
+      {
+        type: "p",
+        text: "Give each installer the same brief. Say how many openings you’re working on, whether you want windows or insulation, and whether the current opener works. Share photos taken from a safe spot if asked. If the door is crooked or stuck open, keep clear and leave the inspection to a technician."
+      },
+      {
+        type: "ol",
+        items: [
+          "**Match the door.** Put the width, height, material, panel design, finish, insulation, and windows side by side. A similar photo doesn’t mean you’re buying the same door.",
+          "**Match the labor.** Look for removal, installation, and haul-away. For a new opening without an old door, ask what needs to be ready before the crew arrives and who does that work.",
+          "**Confirm the hardware and opener.** Ask what tracks, springs, and seals come with the installation. Confirm what stays from the old setup and why it’s suitable for the new one.",
+          "**Get exclusions in writing.** If trim or framing is excluded, find out who handles it and when. Ask what happens if the installer finds damage that wasn’t visible when they quoted the job.",
+          "**Ask what happens at handoff.** Confirm the installer will show you how the door and controls work. Ask how to get help if something isn’t right after installation. If terms differ for parts and labor, get both in writing."
+        ]
+      },
+      {
+        type: "p",
+        text: "Keep the quote you’re comparing. If someone revises it over the phone, ask for the updated version in writing so you know which model and scope you agreed to. That matters more than a 2027 online estimate that doesn’t describe your door."
+      },
+      {
+        type: "h2",
+        text: "When is repair the better use of your money?"
+      },
+      {
+        type: "p",
+        text: "Get a repair opinion first if one part failed and the door itself is in good shape. A problem with a spring, sensor, or opener isn’t proof that all the panels and hardware need to go. Ask the technician to show you what failed and explain whether repairing that issue gets you back to a safely working door."
+      },
+      {
+        type: "p",
+        text: "Replacement is a separate conversation when the door has significant panel damage, the opening needs a different setup, or you’ve had repeated problems and want to compare your options. Ask for a repair scope and a replacement scope if both make sense. Compare what each actually solves."
+      },
+      {
+        type: "p",
+        text: "**Pinky’s Garage Doors helps Phoenix homeowners compare repair and garage door replacement before they commit.** Call Pinky’s Garage Doors at **(480) 901-0355** to describe the issue and ask what needs checking. If the door can’t be operated safely, leave it alone rather than running it again to demonstrate the problem."
+      },
+      {
+        type: "h2",
+        text: "What should you have ready before you call?"
+      },
+      {
+        type: "p",
+        text: "Write down what you need the door to do differently. Maybe you’re replacing damaged panels, want more daylight, or want to keep the current opener and change only the door. Putting that goal first helps the installer suggest a straightforward setup before you sort through finishes and add-ons."
+      },
+      {
+        type: "p",
+        text: "If you’re gathering quotes in 2027 but doing the work later, ask when the written quote stops being valid. Ask what happens to your schedule and scope if you change the model after accepting the quote. Those answers are more useful than trying to hold an online estimate to a job it never described."
+      },
+      {
+        type: "h2",
+        text: "FAQ"
+      },
+      {
+        type: "h3",
+        text: "How do I estimate garage door installation cost in Phoenix?"
+      },
+      {
+        type: "p",
+        text: "Get an itemized installed quote based on your opening and preferred door. Confirm that labor, hardware, old-door removal, and any opener work are listed."
+      },
+      {
+        type: "h3",
+        text: "Can I get a useful quote without knowing the door size?"
+      },
+      {
+        type: "p",
+        text: "Yes, you can start with a description and photos taken from a safe spot. Have the installer confirm measurements and clearance before approving the final order."
+      },
+      {
+        type: "h3",
+        text: "Do garage door installation quotes include haul-away?"
+      },
+      {
+        type: "p",
+        text: "Not always. Ask whether the old door and hardware will be removed and hauled away, and have the answer added to the quote."
+      },
+      {
+        type: "h3",
+        text: "Can I keep my current garage door opener?"
+      },
+      {
+        type: "p",
+        text: "Yes, if the installer confirms it is in good condition and compatible with the new setup. Ask whether the quote includes reconnecting it."
+      },
+      {
+        type: "h3",
+        text: "Will adding garage door windows change my quote?"
+      },
+      {
+        type: "p",
+        text: "It can. Ask for an option with windows and an option without, using the same door size, construction, and finish for both."
+      },
+      {
+        type: "h3",
+        text: "Does a broken spring mean I need garage door replacement?"
+      },
+      {
+        type: "p",
+        text: "No. Have a technician check whether a spring repair will restore safe operation before pricing a full replacement. Leave the springs and cables alone."
+      },
+      {
+        type: "h2",
+        text: "One last thing"
+      },
+      {
+        type: "p",
+        text: "Ask for the **exact door model and any exclusions on the same written quote**. Model details let you compare like for like; exclusions tell you what you’ll still need to arrange. Settle the fit and installation scope first. You can pick the finish once you know you’re comparing doors that will work in your garage."
+      },
+      {
+        type: "h2",
+        text: "Related guides"
+      },
+      {
+        type: "ul",
+        items: [
+          "[How to decide whether to repair or replace your garage door](/blog/repair-or-replace-garage-door)",
+          "[Garage door maintenance for Arizona heat](/blog/garage-door-maintenance-arizona-heat)",
+          "[What to do if your garage door is stuck open](/blog/garage-door-stuck-open-phoenix)"
         ]
       }
     ]

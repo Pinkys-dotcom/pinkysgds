@@ -21,7 +21,7 @@ export async function generateMetadata({
   const post = getBlogPost(slug);
   if (!post) return {};
 
-  const title = `${post.title} | Pinky's Garage Doors`;
+  const title = post.seoTitle ?? `${post.title} | Pinky's Garage Doors`;
   const url = `/blog/${post.slug}`;
   const image = post.image
     ? { url: post.image.src, width: post.image.width, height: post.image.height }
@@ -194,7 +194,11 @@ export default async function BlogPostPage({
               width={post.image.width}
               height={post.image.height}
               priority
-              sizes="(min-width: 768px) 440px, 90vw"
+              sizes={
+                post.image.width > post.image.height
+                  ? "(min-width: 768px) 720px, 92vw"
+                  : "(min-width: 768px) 440px, 90vw"
+              }
               className="mx-auto mb-8 h-auto max-h-[520px] w-auto rounded-lg shadow-sm"
             />
           )}
