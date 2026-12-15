@@ -1,0 +1,15 @@
+{
+  "slug": "ryze-setup-test",
+  "title": "Publishing preview check",
+  "body_markdown": "Preview content for validating the article layout.\n\n## Example section\n\n- First item\n- [Emergency garage door repair](/services/emergency-garage-door-repair)",
+  "body_html": "<p>Preview content for validating the article layout.</p><h2>Example section</h2><ul><li>First item</li><li><a href=\"/services/emergency-garage-door-repair\">Emergency garage door repair</a></li></ul>",
+  "blocks": [],
+  "meta_title": "Publishing preview check",
+  "meta_description": "Test content for the Pinky’s publishing preview.",
+  "excerpt": "Test content for the Pinky’s publishing preview.",
+  "primary_keyword": null,
+  "image": null,
+  "published_at": "2026-12-15T00:00:00Z",
+  "updated_at": "2026-12-15T00:00:00Z",
+  "status": "published"
+}
