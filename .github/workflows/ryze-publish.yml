@@ -1,0 +1,25 @@
+name: Ryze publishing
+on:
+  push:
+    paths:
+      - 'blog/data/**'
+      - 'scripts/ryze-convert.mjs'
+      - '.github/workflows/ryze-publish.yml'
+permissions:
+  contents: read
+concurrency:
+  group: ryze-publish-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/ryze-convert.mjs
+      - run: npm ci
+      - run: npm run build
